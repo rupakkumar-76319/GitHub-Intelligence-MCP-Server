@@ -107,3 +107,159 @@ The docs are also available in [llms.txt format](https://llmstxt.org/):
 Any page can be accessed as markdown by appending `.md` to the URL. For example, this page becomes `https://gofastmcp.com/getting-started/welcome.md`.
 
 You can also copy any page as markdown by pressing "Cmd+C" (or "Ctrl+C" on Windows) on your keyboard.
+
+# GitHub Intelligence MCP Server
+
+An MCP-based GitHub intelligence server built with **Python, FastMCP, GitHub REST API, HTTPX, and Claude Desktop**.
+
+The project aims to evolve from a basic GitHub MCP server into an advanced AI-powered repository intelligence platform through five major development stages.
+
+## Project Roadmap
+
+### Stage 1 — GitHub Repository Intelligence
+
+**Current stage**
+
+#### MCP Setup
+- [x] Initialize FastMCP server
+- [x] Configure server name and instructions
+- [x] Integrate GitHub REST API
+- [x] Configure environment variables using `.env`
+
+#### Repository Intelligence Tools
+- [x] Get repository statistics
+- [x] Read repository README files
+- [x] Search repositories using keywords
+- [x] Find repositories belonging to a user
+- [x] Retrieve commit history
+- [x] Retrieve repository contributors
+
+#### Issue Intelligence
+- [x] Search open issues by keyword
+- [x] Search closed issues by keyword
+- [x] Create GitHub issues
+- [x] Find stale issues
+
+#### Pull Request Intelligence
+- [x] Summarize pull requests
+
+#### API Handling and Reliability
+- [x] Implement basic HTTP error handling
+- [x] Implement basic network exception handling
+- [x] Implement pagination in stale issue retrieval
+- [ ] Implement reusable pagination across applicable tools
+- [ ] Improve rate-limit handling
+- [ ] Review timeout consistency across API requests
+
+#### Documentation and Integration
+- [x] Create project-specific documentation
+- [x] Add dependency requirements file
+- [x] Add `.env.example`
+- [x] Verify Claude Desktop integration
+- [x] Test all MCP tools end to end
+
+### Stage 2 — AI Repository Understanding
+
+- [ ] Integrate an LLM
+- [ ] Analyze pull request changes and diffs
+- [ ] Explain repository code
+- [ ] Analyze issues and README content
+- [ ] Generate repository health insights
+- [ ] Provide structured recommendations
+
+### Stage 3 — Semantic Repository Intelligence
+
+- [ ] Build repository data ingestion
+- [ ] Implement code and document chunking
+- [ ] Generate embeddings
+- [ ] Integrate vector storage
+- [ ] Implement semantic search
+- [ ] Implement BM25 keyword retrieval
+- [ ] Implement hybrid retrieval
+- [ ] Implement Reciprocal Rank Fusion (RRF)
+
+### Stage 4 — Production AI Engineering Platform
+
+- [ ] Build FastAPI integration
+- [ ] Implement authentication and authorization
+- [ ] Add caching and retry mechanisms
+- [ ] Implement monitoring and logging
+- [ ] Improve security
+- [ ] Add Docker support
+- [ ] Optimize performance
+
+### Stage 5 — Enterprise AI Repository Intelligence
+
+- [ ] Integrate LangGraph
+- [ ] Implement Agentic RAG
+- [ ] Build multi-step repository intelligence workflows
+- [ ] Develop advanced AI-powered GitHub analysis
+- [ ] Integrate intelligent automation
+
+---
+
+## Current Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core development |
+| FastMCP | MCP server |
+| GitHub REST API | GitHub data access |
+| HTTPX | HTTP requests |
+| python-dotenv | Environment configuration |
+| Claude Desktop | MCP client |
+
+## Project Goal
+
+To build an intelligent GitHub assistant that can retrieve, understand, analyze, and eventually automate repository-related workflows using MCP, LLMs, RAG, and agentic AI.
+
+**Development approach:** Complete each stage progressively while preserving the existing implementation and improving the architecture when appropriate.
+
+Stage 1 — GitHub Repository Intelligence
+Your current stage
+What to learn	Official documentation
+MCP server and tools	FastMCP documentation -- https://docs.github.com/en/rest
+GitHub REST API	GitHub REST API guide
+Pagination	GitHub pagination -- https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api
+Rate limits	GitHub rate limits
+Issues and PRs	Issues API · Pull requests API
+HTTP requests	HTTPX documentation
+
+Start with GitHub pagination. It explains how to use response Link headers and per_page to retrieve multiple pages. 
+GitHub Docs+1
+
+Stage 2 — AI Repository Understanding
+What to learn	Documentation
+LLM integration	Anthropic API documentation
+Tool calling	Anthropic tool use
+Structured JSON output	Structured outputs
+
+Focus on prompt engineering, context management, tool calling, and structured responses. 
+GitHub+1
+
+Stage 3 — Semantic Repository Intelligence
+Important AI/ML learning stage
+What to learn	Documentation
+RAG fundamentals	LangChain RAG concepts
+Chunking	Text splitters
+Embeddings	Embedding models
+Vector databases	Vector stores
+Semantic search	Build a semantic search engine
+BM25	BM25 retriever
+Hybrid retrieval and RRF	Ensemble retriever
+
+These resources cover document splitting, embedding generation, similarity search, and combining retrieval rankings. 
+GitHub+2
+
+Stage 4 — Production AI Engineering
+What to learn	Documentation
+FastAPI	FastAPI tutorial
+Authentication	Security
+Testing	Testing
+Docker	Docker getting started
+
+Stage 5 — Enterprise AI Repository Intelligence
+What to learn	Documentation
+LangGraph fundamentals	LangGraph overview
+Workflows and agents	Workflows and agents
+Agentic RAG	Build a custom RAG agent
