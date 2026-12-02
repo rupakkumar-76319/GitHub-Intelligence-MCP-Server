@@ -1,6 +1,6 @@
 import os
 import httpx # Needed in every tool to call GitHub API
-from main import mcp
+from server import mcp
 from datetime import datetime, timezone
 import base64
 
